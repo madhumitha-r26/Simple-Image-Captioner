@@ -223,6 +223,12 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 ## 📷 Screenshot
 ![alt text](<Screenshot.png>)
+
+## Demo Video
+
+[https://youtu.be/NqASoCgI8hI?si=xAaeh9e-U0-bS6d8](https://youtu.be/NqASoCgI8hI?si=xAaeh9e-U0-bS6d8)
+
+
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
