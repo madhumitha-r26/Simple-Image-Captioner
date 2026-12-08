@@ -49,10 +49,19 @@ if uploaded_file is not None:
                                 "content": [{
                                         "type": "text",
                                     "text": (
-                                        "Describe this image in one single, clear, natural, and polished paragraph. "
-                                        "Write it as a ready-to-use caption suitable for posting on social media. "
-                                        "Do not give multiple options, do not add titles, and do not explain anything. "
-                                        "Just output one clean description."
+                                       "Analyze the uploaded image carefully and generate an engaging, creative, "
+                                        "and attractive social media caption based on its visual content. "
+                                        "Understand the objects, people, activities, mood, setting, and overall "
+                                        "theme of the image before writing the caption. "
+                                        "Make the caption sound natural, expressive, and human-written, with an "
+                                        "appropriate tone that connects with the audience. "
+                                        "Include relevant emojis naturally to make the caption more engaging. "
+                                        "Add 5-10 relevant and trending-style hashtags related to the image "
+                                        "at the end of the caption. "
+                                        "Keep the caption concise, meaningful, and ready to post on social media. "
+                                        "Do not make assumptions about details that are not visible in the image. "
+                                        "Do not provide multiple caption options, explanations, or titles. "
+                                        "Output only the final social media caption with relevant emojis and hashtags."
                                     ),
                                         },
                                     {
@@ -70,7 +79,6 @@ if uploaded_file is not None:
 
                     description = response.choices[0].message.content
 
-                    st.success("✅ Description generated!")
                     st.markdown("### Description")
 
                     # Display the text with wrapping
