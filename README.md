@@ -212,7 +212,7 @@ If you have ideas for improvements or want to add new features:
 
 ## 👨‍💻 Author
 
-**Your Name**
+*Madhumitha R*
 
 GitHub: https://github.com/madhumitha-r26
 
@@ -220,6 +220,9 @@ GitHub: https://github.com/madhumitha-r26
 
 This project is open-source and available under the [MIT License](LICENSE).
 
+
+## 📷 Screenshot
+![alt text](<Screenshot.png>)
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
